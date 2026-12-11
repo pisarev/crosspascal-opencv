@@ -1,12 +1,16 @@
 {
   "schema": "crosspascal-windows-source-index-v1",
-  "release_id": "early-access-025-r1",
+  "release_id": "early-access-026",
+  "candidate_id": "source023-ea026-namespace-20261211",
   "repository": "crosspascal-opencv",
+  "base_release_id": "early-access-025-r1",
+  "base_source_index_sha256": "319a0878e0232eba1faeb04e2a611978639a9fb594eef87f8b6f15773349ac61",
+  "publication_status": "Unpublished EA026 preparation candidate; tag, release and public downloads have not been created.",
   "local_metadata": [
     {
-      "kind": "file_or_directory",
       "path": ".git",
-      "reason": "Git metadata"
+      "kind": "file_or_directory",
+      "reason": "Local Git administration; excluded from the distributed source payload."
     }
   ],
   "members": [
@@ -307,8 +311,8 @@
     },
     {
       "path": "examples/CrossCVHello.lpi",
-      "bytes": 1635,
-      "sha256": "9a96b5ef9f5fadb5ff6a76f5b138ae29754080e400b0d5566194d52ccceed768"
+      "bytes": 1719,
+      "sha256": "bc455ed70d9bd6380fb8042e8927474081580bd29e977ba38efa9f4c50ce0df3"
     },
     {
       "path": "examples/LoadResizeSave.dpr",
@@ -322,8 +326,8 @@
     },
     {
       "path": "examples/LoadResizeSave.lpi",
-      "bytes": 1767,
-      "sha256": "ec8a9dbe1caae92cc563b99469c3267e9aa6a203761f13e9f6956d1bc8b63daf"
+      "bytes": 1851,
+      "sha256": "ed13c3b954d336c280373b4476ad1c39e4ee4a2e8073980ea4aab882e7552039"
     },
     {
       "path": "examples/Prepare-CrossCVHello.cmd",
@@ -354,11 +358,6 @@
       "path": "LICENSE",
       "bytes": 1070,
       "sha256": "04b643fe3d2d95be3b9a0ad9d3882d00a9b2d9dfb74694f35fe8edfc77e67815"
-    },
-    {
-      "path": "LICENSES.tsv",
-      "bytes": 5883,
-      "sha256": "797620867f3d81316c01d06e39c20eadef6cbd6c15c0d30a1f8cdeed82bd0a61"
     },
     {
       "path": "licenses/dav1d/COPYING",
@@ -486,14 +485,14 @@
       "sha256": "f64a0d2030dd3bb501f303eb66097ed92cd0c63f824e515b1116dafbce5346fe"
     },
     {
-      "path": "licenses/opencv/3rdparty/zlib-ng/LICENSE.md",
-      "bytes": 867,
-      "sha256": "d3c80be055d94d798eaa786116e84fa0b010bc11420b5d2060d978ea77845436"
-    },
-    {
       "path": "licenses/opencv/3rdparty/zlib/LICENSE",
       "bytes": 1002,
       "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    {
+      "path": "licenses/opencv/3rdparty/zlib-ng/LICENSE.md",
+      "bytes": 867,
+      "sha256": "d3c80be055d94d798eaa786116e84fa0b010bc11420b5d2060d978ea77845436"
     },
     {
       "path": "licenses/opencv/COPYRIGHT",
@@ -574,6 +573,11 @@
       "path": "licenses/opencv_contrib/modules/wechat_qrcode/LICENSE",
       "bytes": 20273,
       "sha256": "f8549a71cfb8bfa34e6b7d6491fbfac8034673294e2fd80493389e460a496cb5"
+    },
+    {
+      "path": "LICENSES.tsv",
+      "bytes": 5883,
+      "sha256": "797620867f3d81316c01d06e39c20eadef6cbd6c15c0d30a1f8cdeed82bd0a61"
     },
     {
       "path": "mingw-toolchain.cmake",
@@ -721,19 +725,19 @@
       "sha256": "ba328260b7d80a62e6d6659eb1b11802135305097613b911d4dc7d4f11e13153"
     },
     {
-      "path": "PREPARE-EXAMPLES.md",
-      "bytes": 1257,
-      "sha256": "fb17b69599f01f914bf84ba87e6b28359b9fd61d2e8a42d4c39d4e9d4168fbfa"
-    },
-    {
       "path": "prepare/bootstrap.ps1",
-      "bytes": 46281,
-      "sha256": "d16e61dd0404b0eab8ebc51e400ac3c5d3305d2e7d0e4606544ccc03b939175a"
+      "bytes": 50361,
+      "sha256": "28dcabde5a0ae4bbb0617aab05335bc3a7bdb769363d15cfc938fc72562f4453"
     },
     {
       "path": "prepare/prepare-bootstrap.json",
-      "bytes": 139,
-      "sha256": "a25c26c6315f8b08ebf3bd4afef632006592a5984ee4854ff23070cb92e96b40"
+      "bytes": 130,
+      "sha256": "f31c8dc2a9f039a5945746ad060f646a37eb3a36f362cc3a95539920e8326cdf"
+    },
+    {
+      "path": "PREPARE-EXAMPLES.md",
+      "bytes": 1257,
+      "sha256": "fb17b69599f01f914bf84ba87e6b28359b9fd61d2e8a42d4c39d4e9d4168fbfa"
     },
     {
       "path": "README.md",
@@ -755,7 +759,5 @@
       "bytes": 3290,
       "sha256": "5065ff8d5883c80aa06240b3771d133a952127fd6eff2ceed6f1f01a7262f819"
     }
-  ],
-  "documentation_revision": "ea025-r1-20261127",
-  "source_revision": "early-access-025-r1"
+  ]
 }
