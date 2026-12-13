@@ -1,7 +1,7 @@
 {
   "schema": "crosspascal-windows-source-index-v1",
   "release_id": "early-access-026",
-  "candidate_id": "source023-ea026-namespace-20261211",
+  "candidate_id": "source026-ea026-component-terms-20261213",
   "repository": "crosspascal-opencv",
   "base_release_id": "early-access-025-r1",
   "base_source_index_sha256": "319a0878e0232eba1faeb04e2a611978639a9fb594eef87f8b6f15773349ac61",
@@ -726,8 +726,8 @@
     },
     {
       "path": "prepare/bootstrap.ps1",
-      "bytes": 50361,
-      "sha256": "28dcabde5a0ae4bbb0617aab05335bc3a7bdb769363d15cfc938fc72562f4453"
+      "bytes": 54717,
+      "sha256": "16d23585f4f9454a440a5dcda49bad85a5710ce0967154f8f5f409db1d03950f"
     },
     {
       "path": "prepare/prepare-bootstrap.json",
